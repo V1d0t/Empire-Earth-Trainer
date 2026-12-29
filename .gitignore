@@ -1,0 +1,6 @@
+*.log
+logs/
+settings.json
+overlay_settings.json
+.idea/
+.vscode/

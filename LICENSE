@@ -1,0 +1,74 @@
+Empire Earth Trainer — Source-Available Proprietary License
+
+Version 1.0
+
+Copyright (c) 2026 V1d0t. All rights reserved.
+
+1. Source-available, not open source
+
+This project is source-available, not open source. The source code is made publicly visible for transparency, evaluation, and personal use under the terms below. It is not licensed under MIT, Apache-2.0, GPL, or any other open-source license, because those licenses grant broader permissions than the copyright holder intends to grant.
+
+No rights are granted except those expressly stated in this License. All rights not expressly granted are reserved by the copyright holder.
+
+2. Definitions
+"Project" means the Empire Earth Trainer software, including its source code, object code, executable builds, documentation, icons, and other associated files made available by the copyright holder.
+"Copyright Holder" means V1d0t, the owner of the copyright in the Project.
+"You" means any individual or legal entity accessing, using, or interacting with the Project.
+"Official Repository" means the public repository or release page operated by the Copyright Holder from which the Project is distributed.
+3. Permitted use
+
+Subject to your compliance with this License, the Copyright Holder grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable permission to:
+
+View the Project's source code through the Official Repository for personal evaluation, transparency, and educational purposes.
+Run unmodified copies of the Project for personal, non-commercial entertainment on your own Windows computer, for local/single-player gameplay.
+Make private modifications to the source code for your own personal, non-commercial use, provided that you do not distribute, publish, share, or otherwise make the modified version available to any third party.
+Direct others to the Official Repository rather than redistributing copies yourself.
+
+Personal use is at your own risk and subject to all restrictions below.
+
+4. Restrictions
+
+Except as expressly permitted in Section 3, You may not, without the prior written permission of the Copyright Holder:
+
+Commercial use. Use the Project, or any part of it, in any commercial, business, revenue-generating, or for-hire activity, including paid support, paid downloads, subscriptions, advertising, or bundling with a commercial product or service.
+Redistribution. Sell, resell, rent, lease, license, sublicense, distribute, publish, upload, mirror, or otherwise make the Project or any modified version available to any third party, whether for free or for payment, including through app stores, package managers, mod repositories, file hosts, or other websites.
+Modified versions. Distribute, publish, or share modified, translated, patched, decompiled, or derivative versions of the Project. Distribution of modified versions is not automatically permitted.
+Ownership and attribution. Claim ownership, authorship, or copyright of the Project or any part of it; remove, alter, or obscure any copyright, license, or attribution notice; or rename or rebrand the Project in a way that misrepresents its origin.
+Passing off. Distribute the Project, or a modified version, as your own product, or imply endorsement, sponsorship, or affiliation with the Copyright Holder without written permission.
+Circumvention. Remove, bypass, or interfere with any license notice or technical measure used by the Copyright Holder to identify or protect the Project.
+Unlawful or harmful use. Use the Project to violate any law, to infringe the rights of others, or in online multiplayer or other environments where its use is prohibited or would harm other players.
+5. Third-party games and trademarks
+
+The Project is an independent utility and is not affiliated with, endorsed by, or sponsored by the owners or publishers of Empire Earth or The Art of Conquest. Game names, trademarks, and assets belong to their respective owners.
+
+The Project does not include, bundle, or distribute any game executable, game assets, game data files, or game memory dumps.
+You must own a lawful copy of the relevant game to use the Project.
+The Project is intended for supported single-player/local gameplay. Multiplayer compatibility is not guaranteed, and use in online multiplayer may violate the game's terms of service. You are responsible for how you use the Project.
+6. Contributions
+
+If you submit a contribution (for example, a pull request, patch, or suggestion) to the Official Repository, you grant the Copyright Holder a perpetual, worldwide, irrevocable, royalty-free, transferable right to use, reproduce, modify, distribute, and relicense that contribution as part of the Project, unless a separate written agreement states otherwise. You confirm that you have the right to grant this permission.
+
+7. Termination
+
+Your permissions under this License terminate automatically if you breach any term of this License. Upon termination, you must stop using the Project and destroy or delete all copies in your possession or control. Sections 1, 2, 4, 5, 6, 8, 9, 10, and 11 survive termination.
+
+8. No warranty
+
+THE PROJECT IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, OR UNINTERRUPTED OR ERROR-FREE OPERATION. THE COPYRIGHT HOLDER DOES NOT WARRANT THAT THE PROJECT WILL WORK WITH ANY PARTICULAR GAME VERSION, WILL BE FREE OF DEFECTS, OR WILL NOT AFFECT GAME FILES, SAVES, ACCOUNTS, OR SYSTEM STABILITY. YOU USE THE PROJECT ENTIRELY AT YOUR OWN RISK.
+
+9. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, GAME ACCOUNTS, OR GOODWILL, ARISING OUT OF OR RELATED TO THE PROJECT OR THIS LICENSE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. WHERE LIABILITY CANNOT BE EXCLUDED, THE COPYRIGHT HOLDER'S TOTAL LIABILITY SHALL BE LIMITED TO THE GREATER OF THE AMOUNT YOU PAID FOR THE PROJECT (WHICH IS ZERO) OR EUR 10.
+
+10. Public visibility does not prevent copying
+
+The source code is publicly visible, and public visibility does not technically prevent copying, modification, or redistribution. This License does not claim to provide technical protection against copying, nor does it claim that unauthorized copying is impossible. It defines the permissions the Copyright Holder grants and the terms under which the Project may be used. Copying or using the Project outside these terms may infringe the Copyright Holder's rights. Any permitted copy must retain all copyright and license notices.
+
+11. General
+This License is not legal advice. The Copyright Holder should consult a qualified lawyer before publishing or enforcing it.
+If any provision of this License is held invalid or unenforceable, the remaining provisions remain in full force and effect.
+No waiver of any term is effective unless in writing.
+This License is governed by the laws of Georgia (the country), without regard to conflict-of-law rules. Disputes shall be brought before the courts of Georgia (the country), unless mandatory local law requires otherwise.
+Questions about permissions beyond this License may be sent through: https://github.com/V1d0t
+
+By accessing, copying, running, or modifying the Project, You acknowledge that You have read and agree to be bound by this License. If You do not agree, do not use the Project.
