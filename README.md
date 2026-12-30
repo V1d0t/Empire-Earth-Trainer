@@ -8,7 +8,7 @@ Overlay trainer for **Empire Earth** (NeoEE RC Patch 2.2) and
 Grab the latest release from the
 [Releases page](https://github.com/V1d0t/Empire-Earth-Trainer/releases).
 
-1. Download `EmpireEarthTrainer-v1.1.6-Windows-x64.zip`
+1. Download `EmpireEarthTrainer-v1.1.7-Windows-x64.zip`
 2. Extract to any folder
 3. Right-click `EmpireEarthTrainer.exe` -> **Run as administrator**
 
@@ -44,7 +44,7 @@ through to the game) and never takes focus from the game.
 
 - **Quick Add Resources** — add a chosen amount to all five resources at once
 - **Resources** — add per-resource, set all to a value, auto-refill, or cycle the increment (10k -> 999,999)
-- **Population** — raise the pop cap (presets up to +250,000) or freeze current pop at 2
+- **Population** — raise the pop cap (presets up to +999,999)
 - **Hero God Mode** — lock HP and Power on heroes; follows age/hero upgrades
 - **Unit HP Locks** — lock one unit or all units at max HP
 - **Active Locks** — inspect, stop one lock, or stop all
@@ -57,6 +57,9 @@ through to the game) and never takes focus from the game.
 If the trainer detects the game in Multiplayer, it closes itself.
 Single-player, campaign and skirmish are unaffected. Relaunch the trainer
 to use it again.
+
+The panel hides while the game window is not visible (for example when you
+alt-tab away) and reappears when you return. Active locks keep running.
 
 ## Where settings and logs live
 

@@ -2,6 +2,17 @@
 
 Binary distribution only. Source code is not published in this repository.
 
+## v1.1.7
+
+- Removed the "Freeze Current Pop" feature (it was not working reliably).
+- Added pop-cap presets: 450k, 500k, 999,999 bonus.
+- Trainer now hides its panel while the game window is not visible
+  (alt-tab, loading) and shows it again when the game comes back.
+  Existing hero/unit locks keep running; a signed-in session stays
+  signed-in.
+- The guard module is now obfuscated in the shipped binary to make
+  casual reverse-engineering harder.
+
 ## v1.1.6
 
 - Fixed "Freeze Current Pop" target (0 -> 2): the game treats pop=0 as

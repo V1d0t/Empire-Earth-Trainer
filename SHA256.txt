@@ -1,2 +1,2 @@
-191de302daf1d31b6194a043f0221b99c8d1ecc5062937169813e7dcbde571c7  EmpireEarthTrainer.exe
-91a8d92fbe41147535ba432b4c22c31eb646460143476d0b34d93c4f9047677a  EmpireEarthTrainer-v1.1.6-Windows-x64.zip
+1be24d8dbc4661ddc7bae4adbb3ce4ce7126b7b6679ad1391a694d6c48b67dbd  EmpireEarthTrainer.exe
+93c67b92eb55b35326c6873017ced3e143059646d7d85e712c59869ac32071b5  EmpireEarthTrainer-v1.1.7-Windows-x64.zip
