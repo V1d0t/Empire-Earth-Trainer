@@ -2,6 +2,16 @@
 
 Binary distribution only. Source code is not published in this repository.
 
+## v1.1.9
+
+- Added a "Filter: All / Units / Buildings" row to the Unit HP Locks
+  screen. Buildings (House, Barracks, Wall, Gate, Fortress, Airport,
+  Wonders, etc.) are separated from mobile units.
+- PathPoint markers (internal game objects with 1 HP) are no longer listed.
+- Each unit row now shows its category tag (INFANTRY, CAVALRY, SIEGE,
+  TANK, SHIP, SUBMARINE, AIRCRAFT, MECH, CITIZEN, HERO, BUILDING).
+- "Lock ALL" and "Heal ALL" now respect the active filter.
+
 ## v1.1.8
 
 - Added "Heal ALL units to max HP" to the Unit HP Locks screen

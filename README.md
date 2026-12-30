@@ -8,7 +8,7 @@ Overlay trainer for **Empire Earth** (NeoEE RC Patch 2.2) and
 Grab the latest release from the
 [Releases page](https://github.com/V1d0t/Empire-Earth-Trainer/releases).
 
-1. Download `EmpireEarthTrainer-v1.1.8-Windows-x64.zip`
+1. Download `EmpireEarthTrainer-v1.1.9-Windows-x64.zip`
 2. Extract to any folder
 3. Right-click `EmpireEarthTrainer.exe` -> **Run as administrator**
 
@@ -46,7 +46,7 @@ through to the game) and never takes focus from the game.
 - **Resources** — add per-resource, set all to a value, auto-refill, or cycle the increment (10k -> 999,999)
 - **Population** — raise the pop cap (presets up to +999,999)
 - **Hero God Mode** — lock HP and Power on heroes; follows age/hero upgrades
-- **Unit HP Locks** — lock one unit or all units at max HP, or heal all units to max HP
+- **Unit HP Locks** — **Filter: All** cycles All / Units / Buildings; every row shows its category tag (INFANTRY, CAVALRY, SIEGE, TANK, SHIP, SUBMARINE, AIRCRAFT, MECH, CITIZEN, HERO, BUILDING); lock or heal all units in view at max HP; PathPoint markers are omitted
 - **Active Locks** — inspect, stop one lock, or stop all
 - **Instant Build / Brainstorm** — toggle the game's Brainstorm flag
 - **Reveal Map / No Fog** — toggle world visibility
