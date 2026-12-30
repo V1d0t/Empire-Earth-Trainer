@@ -2,6 +2,14 @@
 
 Binary distribution only. Source code is not published in this repository.
 
+## v1.1.8
+
+- Added "Heal ALL units to max HP" to the Unit HP Locks screen
+  (heals only your own units).
+- Fixed alt-tab not hiding the panel when a session was already
+  signed in. The panel now hides whenever the game window is not
+  visible, regardless of session state.
+
 ## v1.1.7
 
 - Removed the "Freeze Current Pop" feature (it was not working reliably).
