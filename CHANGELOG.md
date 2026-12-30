@@ -2,7 +2,19 @@
 
 Binary distribution only. Source code is not published in this repository.
 
-## v1.1.5 (current)
+## v1.1.6
+
+- Fixed "Freeze Current Pop" target (0 -> 2): the game treats pop=0 as
+  uninitialized and recomputed it from the units list, defeating the
+  freeze. Pop=2 keeps the cap check trusting the value.
+- Fixed alt-tab losing active locks (heroes/units) when Multiplayer was
+  not authorized. Transient UNCERTAIN states now only pause new actions;
+  existing locks keep running. Verified multiplayer states still stop
+  freezes and hard-exit.
+- Added scripts\build_release.bat: one command builds public + developer
+  channels with ZIP and SHA-256 artifacts for the current version.
+
+## v1.1.5
 
 - Fixed overlay flicker in Multiplayer (improved window Z-order handling)
 - Fixed Art of Conquest Multiplayer detection
