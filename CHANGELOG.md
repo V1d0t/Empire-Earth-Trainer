@@ -2,6 +2,17 @@
 
 Binary distribution only. Source code is not published in this repository.
 
+## v1.1.10
+
+- Reordered the Unit HP Locks screen: Filter, Lock ALL and Heal ALL
+  moved above the unit list. Bulk actions follow the active filter
+  ("in view" / "units" / "buildings").
+- Unit rows trimmed (no base address in the meta line; category tag
+  no longer duplicated).
+- Selected unit's full details (name, HP, category, address) now shown
+  on a single line above the key hints.
+- Filter row now responds to 4/6 to cycle All / Units / Buildings.
+
 ## v1.1.9
 
 - Added a "Filter: All / Units / Buildings" row to the Unit HP Locks
