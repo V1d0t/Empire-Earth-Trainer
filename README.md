@@ -8,7 +8,7 @@ Overlay trainer for **Empire Earth** (NeoEE RC Patch 2.2) and
 Grab the latest release from the
 [Releases page](https://github.com/V1d0t/Empire-Earth-Trainer/releases).
 
-1. Download `EmpireEarthTrainer-v1.1.10-Windows-x64.zip`
+1. Download `EmpireEarthTrainer-v1.1.11-Windows-x64.zip`
 2. Extract to any folder
 3. Right-click `EmpireEarthTrainer.exe` -> **Run as administrator**
 
@@ -60,6 +60,7 @@ to use it again.
 
 The panel hides while the game window is not visible (for example when you
 alt-tab away) and reappears when you return. Active locks keep running.
+The trainer exits automatically 5 seconds after the game process exits.
 
 ## Where settings and logs live
 

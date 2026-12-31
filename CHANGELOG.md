@@ -2,6 +2,17 @@
 
 Binary distribution only. Source code is not published in this repository.
 
+## v1.1.11
+
+- The trainer now exits automatically 5 seconds after the game process
+  exits, so no hidden background process stays running and no session
+  log keeps growing after a game session ends.
+- While no game is attached, keystrokes are no longer logged to the
+  session file (only after a game is attached — CC entry needs an
+  attached game).
+- Heartbeat log throttled to 10s intervals when no game is attached
+  (was 2s).
+
 ## v1.1.10
 
 - Reordered the Unit HP Locks screen: Filter, Lock ALL and Heal ALL
